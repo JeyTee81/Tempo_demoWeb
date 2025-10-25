@@ -1,0 +1,11 @@
+{
+  "elements": {},
+  "imports": [
+    "package:flutter/material.dart",
+    "package:flutter_riverpod/flutter_riverpod.dart",
+    "package:go_router/go_router.dart",
+    "package:tempo/core/providers/providers.dart",
+    "package:tempo/core/models/article.dart",
+    "package:tempo/features/articles/presentation/widgets/article_tile.dart"
+  ]
+}

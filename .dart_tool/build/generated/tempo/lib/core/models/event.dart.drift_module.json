@@ -1,0 +1,6 @@
+{
+  "elements": {},
+  "imports": [
+    "package:tempo/core/database/database.dart"
+  ]
+}

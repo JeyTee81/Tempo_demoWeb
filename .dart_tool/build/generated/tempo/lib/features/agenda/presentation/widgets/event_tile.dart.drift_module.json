@@ -1,0 +1,9 @@
+{
+  "elements": {},
+  "imports": [
+    "package:flutter/material.dart",
+    "package:tempo/core/database/database.dart",
+    "package:tempo/core/models/event.dart",
+    "package:intl/intl.dart"
+  ]
+}

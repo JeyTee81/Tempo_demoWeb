@@ -1,0 +1,12 @@
+{
+  "elements": {},
+  "imports": [
+    "package:flutter/material.dart",
+    "package:flutter_riverpod/flutter_riverpod.dart",
+    "package:go_router/go_router.dart",
+    "package:drift/drift.dart",
+    "package:tempo/core/providers/providers.dart",
+    "package:tempo/core/database/database.dart",
+    "package:tempo/features/contacts/presentation/widgets/image_picker_widget.dart"
+  ]
+}

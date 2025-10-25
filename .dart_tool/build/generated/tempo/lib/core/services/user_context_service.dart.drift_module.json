@@ -1,0 +1,9 @@
+{
+  "elements": {},
+  "imports": [
+    "package:flutter_riverpod/flutter_riverpod.dart",
+    "package:drift/drift.dart",
+    "package:tempo/core/database/database.dart",
+    "package:tempo/core/services/user_service.dart"
+  ]
+}

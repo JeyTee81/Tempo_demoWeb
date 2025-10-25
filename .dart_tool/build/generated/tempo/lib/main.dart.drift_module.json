@@ -1,0 +1,13 @@
+{
+  "elements": {},
+  "imports": [
+    "package:flutter/material.dart",
+    "package:flutter_riverpod/flutter_riverpod.dart",
+    "package:go_router/go_router.dart",
+    "package:intl/date_symbol_data_local.dart",
+    "package:tempo/core/database/database.dart",
+    "package:tempo/core/router/app_router.dart",
+    "package:tempo/core/theme/app_theme.dart",
+    "package:tempo/core/services/auto_backup_service.dart"
+  ]
+}

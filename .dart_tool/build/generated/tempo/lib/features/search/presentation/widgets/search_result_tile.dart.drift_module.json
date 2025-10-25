@@ -1,0 +1,8 @@
+{
+  "elements": {},
+  "imports": [
+    "package:flutter/material.dart",
+    "package:tempo/core/models/search_result.dart",
+    "package:intl/intl.dart"
+  ]
+}

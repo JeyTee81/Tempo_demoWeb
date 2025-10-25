@@ -1,0 +1,11 @@
+{
+  "elements": {},
+  "imports": [
+    "package:flutter/material.dart",
+    "package:url_launcher/url_launcher.dart",
+    "package:go_router/go_router.dart",
+    "package:tempo/core/database/database.dart",
+    "package:tempo/core/models/article.dart",
+    "package:intl/intl.dart"
+  ]
+}

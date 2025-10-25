@@ -1,0 +1,12 @@
+{
+  "elements": {},
+  "imports": [
+    "package:flutter/material.dart",
+    "package:flutter_riverpod/flutter_riverpod.dart",
+    "package:go_router/go_router.dart",
+    "package:tempo/core/providers/providers.dart",
+    "package:tempo/core/models/search_result.dart",
+    "package:tempo/features/search/presentation/widgets/search_result_tile.dart",
+    "package:tempo/features/search/presentation/widgets/advanced_search_filters.dart"
+  ]
+}

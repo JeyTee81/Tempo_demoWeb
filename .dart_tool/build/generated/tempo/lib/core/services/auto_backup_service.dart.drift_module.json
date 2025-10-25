@@ -1,0 +1,9 @@
+{
+  "elements": {},
+  "imports": [
+    "package:flutter_riverpod/flutter_riverpod.dart",
+    "package:tempo/core/services/backup_service.dart",
+    "package:shared_preferences/shared_preferences.dart",
+    "package:intl/intl.dart"
+  ]
+}

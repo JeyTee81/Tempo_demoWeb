@@ -1,0 +1,13 @@
+{
+  "elements": {},
+  "imports": [
+    "package:flutter/material.dart",
+    "package:flutter_riverpod/flutter_riverpod.dart",
+    "package:go_router/go_router.dart",
+    "package:tempo/core/providers/providers.dart",
+    "package:tempo/features/home/presentation/widgets/dashboard_card.dart",
+    "package:tempo/features/home/presentation/widgets/today_events_card.dart",
+    "package:tempo/features/home/presentation/widgets/upcoming_events_card.dart",
+    "package:tempo/features/home/presentation/widgets/recent_articles_card.dart"
+  ]
+}

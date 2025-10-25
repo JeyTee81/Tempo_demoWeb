@@ -1,0 +1,15 @@
+{
+  "elements": {},
+  "imports": [
+    "package:flutter_riverpod/flutter_riverpod.dart",
+    "package:path_provider/path_provider.dart",
+    "package:file_picker/file_picker.dart",
+    "package:tempo/core/database/database.dart",
+    "package:tempo/core/services/user_service.dart",
+    "package:tempo/core/models/user.dart",
+    "package:tempo/core/models/contact.dart",
+    "package:tempo/core/models/article.dart",
+    "package:tempo/core/models/event.dart",
+    "package:intl/intl.dart"
+  ]
+}

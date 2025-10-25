@@ -1,0 +1,105 @@
+{
+  "elements": {
+    "AppDatabase": {
+      "id": {
+        "library_uri": "package:tempo/core/database/database.dart",
+        "name": "AppDatabase"
+      },
+      "declaration": {
+        "source_uri": "package:tempo/core/database/database.dart",
+        "offset": 619,
+        "name": "AppDatabase"
+      },
+      "references": [
+        {
+          "library_uri": "package:tempo/core/database/tables.dart",
+          "name": "users"
+        },
+        {
+          "library_uri": "package:tempo/core/database/tables.dart",
+          "name": "contacts"
+        },
+        {
+          "library_uri": "package:tempo/core/database/tables.dart",
+          "name": "articles"
+        },
+        {
+          "library_uri": "package:tempo/core/database/tables.dart",
+          "name": "events"
+        },
+        {
+          "library_uri": "package:tempo/core/database/tables.dart",
+          "name": "event_contacts"
+        },
+        {
+          "library_uri": "package:tempo/core/database/tables.dart",
+          "name": "event_articles"
+        },
+        {
+          "library_uri": "package:tempo/core/database/tables.dart",
+          "name": "article_contacts"
+        }
+      ],
+      "type": "database",
+      "tables": [
+        {
+          "library_uri": "package:tempo/core/database/tables.dart",
+          "name": "users"
+        },
+        {
+          "library_uri": "package:tempo/core/database/tables.dart",
+          "name": "contacts"
+        },
+        {
+          "library_uri": "package:tempo/core/database/tables.dart",
+          "name": "articles"
+        },
+        {
+          "library_uri": "package:tempo/core/database/tables.dart",
+          "name": "events"
+        },
+        {
+          "library_uri": "package:tempo/core/database/tables.dart",
+          "name": "event_contacts"
+        },
+        {
+          "library_uri": "package:tempo/core/database/tables.dart",
+          "name": "event_articles"
+        },
+        {
+          "library_uri": "package:tempo/core/database/tables.dart",
+          "name": "article_contacts"
+        }
+      ],
+      "views": [],
+      "includes": [],
+      "queries": [],
+      "schema_version": 1,
+      "daos": [
+        {
+          "library_uri": "package:tempo/core/database/daos.dart",
+          "name": "ContactDao"
+        },
+        {
+          "library_uri": "package:tempo/core/database/daos.dart",
+          "name": "ArticleDao"
+        },
+        {
+          "library_uri": "package:tempo/core/database/daos.dart",
+          "name": "EventDao"
+        }
+      ],
+      "has_constructor_arg": false
+    }
+  },
+  "imports": [
+    "package:drift/drift.dart",
+    "package:drift/native.dart",
+    "package:path_provider/path_provider.dart",
+    "package:path/path.dart",
+    "package:flutter_riverpod/flutter_riverpod.dart",
+    "package:tempo/core/database/tables.dart",
+    "package:tempo/core/database/daos.dart",
+    "package:flutter/foundation.dart"
+  ]
+}

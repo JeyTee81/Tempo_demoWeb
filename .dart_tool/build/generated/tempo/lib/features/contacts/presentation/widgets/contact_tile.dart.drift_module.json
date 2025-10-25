@@ -1,0 +1,10 @@
+{
+  "elements": {},
+  "imports": [
+    "package:flutter/material.dart",
+    "package:cached_network_image/cached_network_image.dart",
+    "package:go_router/go_router.dart",
+    "package:tempo/core/database/database.dart",
+    "package:tempo/core/models/contact.dart"
+  ]
+}

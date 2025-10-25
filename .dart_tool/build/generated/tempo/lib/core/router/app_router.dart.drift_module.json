@@ -1,0 +1,20 @@
+{
+  "elements": {},
+  "imports": [
+    "package:flutter/material.dart",
+    "package:go_router/go_router.dart",
+    "package:flutter_riverpod/flutter_riverpod.dart",
+    "package:tempo/features/home/presentation/pages/home_page.dart",
+    "package:tempo/features/agenda/presentation/pages/agenda_page.dart",
+    "package:tempo/features/agenda/presentation/pages/add_event_page.dart",
+    "package:tempo/features/agenda/presentation/pages/event_detail_page.dart",
+    "package:tempo/features/contacts/presentation/pages/contacts_page.dart",
+    "package:tempo/features/contacts/presentation/pages/add_contact_page.dart",
+    "package:tempo/features/contacts/presentation/pages/contact_detail_page.dart",
+    "package:tempo/features/articles/presentation/pages/articles_page.dart",
+    "package:tempo/features/articles/presentation/pages/add_article_page.dart",
+    "package:tempo/features/articles/presentation/pages/article_detail_page.dart",
+    "package:tempo/features/search/presentation/pages/search_page.dart",
+    "package:tempo/features/backup/presentation/pages/backup_page.dart"
+  ]
+}

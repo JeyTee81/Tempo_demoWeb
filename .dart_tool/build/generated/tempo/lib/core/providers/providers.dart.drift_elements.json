@@ -1,0 +1,1 @@
+{"valid_import":true,"imports":[{"uri":"package:flutter_riverpod/flutter_riverpod.dart","transitive":false},{"uri":"package:tempo/core/database/database.dart","transitive":false},{"uri":"package:tempo/core/repositories/data_repository.dart","transitive":false},{"uri":"package:tempo/core/models/search_result.dart","transitive":false}],"elements":[]}
